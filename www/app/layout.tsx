@@ -5,6 +5,7 @@ import React from "react";
 import { Metadata } from "next";
 
 import Header from "@/components/Header/Header";
+import Link from "@/components/Link/Link";
 import { Main } from "@/components/Main/Main";
 import getAssetsCollection from "@/queries/getAssetsCollection";
 import getHeaderContent from "@/utils/getHeaderContent";
@@ -46,7 +47,19 @@ export default async function RootLayout({
               mainTitlePicture={homePage?.mainTitlePicture}
               assets={header.assets}
             />
-            <Main>{children}</Main>
+            <Main>
+              {children}
+              <footer className="py-0.5 text-xs font-light">
+                fabriqué par Brian<strong>&</strong>Nono
+                <span className="px-2">|</span>
+                <Link
+                  href={`/legal`}
+                  className="cursor-pointer underline hover:text-purple-500"
+                >
+                  mentions légales
+                </Link>
+              </footer>
+            </Main>
           </Container>
           <Loader />
         </body>
