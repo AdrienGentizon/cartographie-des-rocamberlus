@@ -1,3 +1,5 @@
+import { Analytics } from "@vercel/analytics/next";
+
 import React from "react";
 
 import { Metadata } from "next";
@@ -49,6 +51,7 @@ export default async function RootLayout({
           <Loader />
         </body>
       </StorageProvider>
+      <Analytics />
     </html>
   );
 }
