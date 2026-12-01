@@ -85,7 +85,7 @@ export default function LegalPage() {
         jamais transmise.
       </p>
       <p style={paragraphStyle}>
-        <strong>Qui y a accès</strong> : nous-même, ainsi que nos prestataires
+        <strong>Qui y a accès</strong> : nous-mêmes, ainsi que nos prestataires
         techniques (hébergement, envoi des messages de contact), qui agissent
         pour notre compte. Certains sont situés aux États-Unis ; ces transferts
         sont encadrés par le Data Privacy Framework UE–États-Unis ou par des
